@@ -1,6 +1,10 @@
 {
   "name": "ag-claude-toolkit",
   "description": "Aaron's Claude Code plugins",
+  "owner": {
+    "name": "Aaron Graham",
+    "email": "aaron@example.com"
+  },
   "plugins": [
     {
       "name": "superpowers",
