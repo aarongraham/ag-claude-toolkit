@@ -1,0 +1,14 @@
+{
+  "name": "ag-claude-toolkit",
+  "description": "Aaron's Claude Code plugins",
+  "plugins": [
+    {
+      "name": "superpowers",
+      "description": "Opinionated development workflow skills",
+      "source": {
+        "source": "github",
+        "repo": "aarongraham/superpowers"
+      }
+    }
+  ]
+}
